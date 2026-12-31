@@ -1,0 +1,18 @@
+.app {
+  min-height: 100vh;
+  background: var(--color-cotton);
+}
+
+.app__workspace {
+  min-height: 100vh;
+  margin-left: var(--sidebar-width-collapsed);
+  transition: margin-left var(--transition-base);
+}
+
+.app--sidebar-expanded .app__workspace {
+  margin-left: var(--sidebar-width-expanded);
+}
+
+.app__main {
+  min-width: 0;
+}
